@@ -15,7 +15,7 @@
     "@types/jasmine": "^6.0.0",
     "@types/lodash": "^4.17.27",
     "@types/jasmine": "^7.0.0",
-    "@types/lodash": "^4.17.25",
+    "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.11",
     "jasmine": "^7.0.0",
     "jasmine-ts": "^0.4.0",
